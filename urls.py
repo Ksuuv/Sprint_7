@@ -1,0 +1,5 @@
+base_url = 'https://qa-scooter.praktikum-services.ru/api/v1'
+orders_url = '/orders'
+login_url = '/courier/login'
+courier_url = '/courier'
+cancel_order_url = '/orders/cancel'
