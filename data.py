@@ -47,3 +47,11 @@ class OrderData:
         "comment": "Че каво",
         "color": []
         }
+    
+
+class ErrorsText:
+
+    login_already_used = 'Этот логин уже используется. Попробуйте другой.'
+    not_enough_data_account = 'Недостаточно данных для создания учетной записи'
+    not_enough_data_enter = 'Недостаточно данных для входа'
+    account_not_found = 'Учетная запись не найдена'

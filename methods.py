@@ -69,12 +69,6 @@ class LoginCourier(CourierClient):
         response = requests.post(f'{self.base_url}{self.login_url}', data=payload)
         return response
 
-    @allure.step('Метод авторизации и удаления курьера')
-    def login_and_delete_courier(self):
-        courier_id = self.post_login_courier()
-        response = requests.delete(f'{self.base_url}{self.courier_url}/{courier_id.json()['id']}')
-        return response
-
     @allure.step('Метод удаления курьера')
     def delete_courier(self, user_id):
         response = requests.delete(f'{self.base_url}{self.courier_url}/{user_id}')
